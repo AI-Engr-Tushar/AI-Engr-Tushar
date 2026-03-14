@@ -6,28 +6,28 @@ I am passionate about building intelligent systems using machine learning and da
 
 ## 🧠 Skills
 
-Python  
-Machine Learning  
-SnowFlake
-DBT
-GCP
-SQL
-Data Analysis  
-Pandas  
-NumPy  
-Scikit-learn  
+- Python  
+- Machine Learning  
+- Snowflake  
+- dbt  
+- GCP  
+- SQL  
+- Data Analysis  
+- Pandas  
+- NumPy  
+- Scikit-learn
 
 
 ## 📂 Featured Projects
 
 🔹 Customer Churn Prediction  
-Machine learning model to predict customer churn.
+- Machine learning model to predict customer churn.
 
 🔹 House Power Consumption Analysis 
-Pandas and NumPy libraries for finding insights.
+- Pandas and NumPy libraries for finding insights.
 
 🔹 Credit Risk Detection  
-Classifictaion model to classify risk.
+- Classifictaion model to classify risk.
 
 ## 📊 GitHub Stats
 
