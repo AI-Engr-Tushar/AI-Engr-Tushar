@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋 I'm Tushar
 
-<!--
-**AI-Engr-Tushar/AI-Engr-Tushar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 AI Engineer | Data Scientist
 
-Here are some ideas to get you started:
+I am passionate about building intelligent systems using machine learning and data science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Skills
+
+Python  
+Machine Learning  
+SnowFlake
+DBT
+GCP
+SQL
+Data Analysis  
+Pandas  
+NumPy  
+Scikit-learn  
+
+
+## 📂 Featured Projects
+
+🔹 Customer Churn Prediction  
+Machine learning model to predict customer churn.
+
+🔹 House Power Consumption Analysis 
+Pandas and NumPy libraries for finding insights.
+
+🔹 Credit Risk Detection  
+Classifictaion model to classify risk.
+
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=AI-Engr-Tushar&show_icons=true)
+
+## 📫 Connect With Me
+
+LinkedIn:  https://www.linkedin.com/in/tushar-singhal-404829221
